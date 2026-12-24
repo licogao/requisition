@@ -29,7 +29,7 @@ const AppHeader = ({
           className="flex items-center gap-2 bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 md:px-3 py-2 rounded-lg hover:bg-emerald-100 text-xs md:text-sm font-bold transition-colors h-auto md:h-10 shadow-sm" 
           title="開啟離線 CSV 報表檢視器"
         >
-          <FileSpreadsheet size={16} /> 報表檢視
+          <FileSpreadsheet size={16} /> 歷史結案查詢
         </button>
 
         <label className="flex items-center gap-2 bg-slate-50 border px-2 md:px-3 py-2 rounded-lg cursor-pointer hover:bg-slate-100 text-xs md:text-sm font-medium transition-colors h-auto md:h-10">

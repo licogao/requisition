@@ -358,7 +358,7 @@ export default function App() {
         endDate={exportEndDate} setEndDate={setExportEndDate} 
       />
       
-      <CsvViewerModal isOpen={isCsvViewerOpen} onClose={() => setIsCsvViewerOpen(false)} />
+      <CsvViewerModal isOpen={isCsvViewerOpen} onClose={() => setIsCsvViewerOpen(false)} db={db} appId={appId} user={user} />
 
       {showExportFormatSelect && (
         <div className="fixed inset-0 z-[1100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-in fade-in duration-200">
